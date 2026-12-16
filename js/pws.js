@@ -1,5 +1,5 @@
 window.GES_PWS = {
-  APPS_SCRIPT_URL: 'https://script.google.com/macros/s/AKfycbwzwFyXpOQ-cXwwPysKrpcFO0GhLmspoOIlZpx3PGhHvocWbW8akde0YUOvrFtZ8Az3bw/exec',
+  APPS_SCRIPT_URL: 'https://script.google.com/macros/s/AKfycbwHVH0nUFT10Sd0KdQZz-r-2zGpDmB55vWUvu-NIlQObDjkUVDd8rSN6rvXRTeIaQLt3A/exec',
   PLANILHA_ID: '1JRvhHSw95_UbuvEgLmn5qjTkNvkqsioqk3YfN-nebww',
   NOME_LICENCIADO_PADRAO: 'Cícero Torquato',
   VERSAO: '1.0.0 - FASE 2'
